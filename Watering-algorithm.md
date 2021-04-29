@@ -1,0 +1,1 @@
+The watering algorithm is currently making the following assumptions:
